@@ -10,13 +10,13 @@
     <div class="columns">
       <div class="column">
         <div class="footer-logo">
-          <img src="{{ printf "images/logos/%s" $logo | relURL }}">
+          <img src="{{ printf "images/logos/%s" $logo | relURL }}" alt="Hyundai logo" loading="lazy">
         </div>
       </div>
       <div class="column">
         <div class="footer-column">
           <div class="footer-header">
-              <h4>{{ $copyleft }}</h4>
+              <p>{{ $copyleft }}</p>
           </div>
         </div>
       </div>
@@ -41,7 +41,7 @@
       <div class="column">
         <div class="footer-column">
           <div class="footer-header">
-            <h3>{{ $socialMediaTitle }}</h3>
+            {{- with $socialMediaTitle }}<h3>{{ . }}</h3>{{ end }}
             <nav class="level is-mobile">
               <div class="level-left">
                 {{- range $socialMedia }}

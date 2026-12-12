@@ -1,0 +1,16 @@
+{{- $clientLogos := .Site.Params.hero.clientlogos }}
+<div class="hero-foot mb-20">
+  <div class="container">
+    <div class="tabs is-centered">
+      <ul>
+        {{- range $clientLogos }}
+        <li>
+          <a {{ with .url }}href="{{ . }}"{{ end }}>
+            <img class="partner-logo" src="{{ printf "images/logos/clients/%s" .image | relURL }}" alt="{{ .alt }}" height="70" loading="lazy">
+          </a>
+        </li>
+        {{- end }}
+      </ul>
+    </div>
+  </div>
+</div>

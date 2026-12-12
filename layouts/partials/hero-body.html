@@ -1,0 +1,21 @@
+{{- $hero       := .Site.Params.hero }}
+<div class="hero-body">
+  <div class="container">
+    <div class="columns is-vcentered">
+      <div class="column is-5 is-offset-1 landing-caption">
+        <h1 class="title is-1 is-bold is-spaced">{{ $hero.title }}</h1>
+        {{- with $hero.subtitle }}
+        <p class="subtitle is-5 is-muted">{{ . | markdownify }}</p>
+        {{- end }}
+        <p>
+          <a class="button cta rounded primary-btn raised" href="{{ $hero.buttonlink }}">{{ $hero.buttontext }}</a>
+        </p>
+      </div>
+      <div class="column is-5 is-offset-1">
+        <figure class="image">
+          <img src="{{ printf "images/%s" $hero.image | relURL }}" alt="{{ $hero.imagealt | default .Site.Title }}">
+        </figure>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,216 +1,247 @@
-baseURL: http://neverbuyahyundai.com
+# Site Configuration
+baseURL: https://neverbuyahyundai.com/
 languageCode: en-us
-title: Never Buy a Hyundai, Used or New
+title: "Never Buy a Hyundai: Hyundai & Kia Engine Failure, Recalls & Code P1326"
+theme: hugo-fresh
+publishDir: public
 
-theme: 'hugo-fresh'
-publishDir: ../neverbuyahyundai.com
+# The theme imports Bulma as a Go module; use the themes/bulma submodule instead,
+# so the build needs no Go toolchain and works from a clean checkout.
+module:
+  replacements: "github.com/jgthms/bulma -> bulma"
 
-googleAnalytics: G-VG6JK722CS
-# Disables warnings
+services:
+  googleAnalytics:
+    id: G-VG6JK722CS
+
+# Build Configuration
 disableKinds:
-- taxonomy
-- taxonomyTerm
+  - taxonomy
+  - term
+  - RSS
+
+enableRobotsTXT: true
+
 markup:
   goldmark:
     renderer:
-      unsafe: true # Allows you to write raw html in your md files
+      unsafe: true  # Allows raw HTML in markdown files
 
 params:
-  # Open graph allows easy social sharing. If you don't want it you can set it to false or just delete the variable
+  # SEO and Social Sharing
   openGraph: true
-  # Used as meta data; describe your site to make Google Bots happy
-  description: >
-    Hyundai P1326 Error Code Check Engine Light for Sonato, Elantra, Tucson, Santa Fe, Veloster that is a result of engine failure.
-  # Preloader ensures images are loaded before displaying to the user. If you don't want it uncomment to set it to false
-  # preloader: false
-  navbarlogo:
-  # Logo (from static/images/logos/___)
-    image: logos/Hyundai-logo.svg
-    link: /
-    # Default width/height. Uncomment if you need to change
-    #width: 150
-    #height: 86
+  ogimage: images/NoHyundaiAss-urance.jpg
+  description: >-
+    Is your Hyundai or Kia affected? Every model with failure-prone Theta II, Nu and Gamma
+    engines, the NHTSA recalls, the lifetime and 15yr/150k engine warranties, and code P1326.
+
+  # Theme Configuration
+  preloader: false
   font:
     name: "Open Sans"
-    sizes: [400,600]
+    sizes: [400, 600]
+
+  # Navigation
+  navbarlogo:
+    image: logos/Hyundai-logo.svg
+    link: /
+
+  # Hero Section
   hero:
-    # Main hero title
     title: Never Buy a Hyundai, Used or New.
-    # Hero subtitle (optional)
-    subtitle: >
-      Many Hyundai models, over many model years, have been plagued with problems including engine failure. These problems were only published as a "Service Campaign",
-      meaning the problem will not show on a recall report and there is zero obligation for a car reseller to fix the underlying problems. You'll only discover the problem
-      when your Hyundai shows a flashing Check Engine light (Code P1326) and goes into limp mode.
-      No matter how much Hyundai claims you're covered with "Hyundai Assurance", the most assuring warranty is one you never need to use.
-    # Button text
-    buttontext: Learn More
-    # Where the main hero button links to
+    subtitle: >-
+      Millions of Hyundai and Kia vehicles were built with engines whose connecting-rod bearings can
+      wear out, seize, and in some cases catch fire. Some were recalled. Many others are covered only by
+      dealer "service campaigns" and warranty extensions, which do not show up in an NHTSA recall
+      search, so a seller has no obligation to tell you about them. Often the first warning is a flashing
+      Check Engine light (code P1326) and limp mode. No matter how much Hyundai claims you're covered
+      with "Hyundai Assurance", the most assuring warranty is one you never need to use.
+    buttontext: Is My Car Affected?
     buttonlink: "#section2"
-    # Hero image (from static/images/___)
     image: NoHyundaiAss-urance.svg
-    # Footer logos (from static/images/logos/clients/*.svg)
-    # urls are optional
+    imagealt: "No Hyundai Ass-urance: a warning about Hyundai engine failures"
     clientlogos:
-    - logo: elantra
-      url: #elantra
-    - logo: santa-fe
-      url: #santa-fe
-    - logo: sonata
-      url: #sonata
-    - logo: tucson
-      url: #tucson
-    - logo: veloster
-      url: #veloster
-  # Customizable navbar. For a dropdown, add a "sublinks" list.
-  #navbar:
- # - title: Features
-  #   url: /
-  # - title: Pricing
-  #   url: /
-  # - title: Dropdown
-  #   sublinks:
-  #   - title: Dropdown item
-  #     url: /
-  #   - title: Dropdown item
-  #     url: /
-  #   - title: Dropdown item
-  #     url: /
-  # - title: Log in
-  #   url: /
-  # - title: Sign up
-  #   url: /
-  #   button: true
+      - image: elantra-logo.png
+        alt: Hyundai Elantra engine problems
+        url: "#elantra"
+      - image: santa-fe-logo.png
+        alt: Hyundai Santa Fe engine problems
+        url: "#santa-fe"
+      - image: sonata-logo.png
+        alt: Hyundai Sonata engine problems
+        url: "#sonata"
+      - image: tucson-logo.png
+        alt: Hyundai Tucson engine problems
+        url: "#tucson"
+      - image: veloster-logo.png
+        alt: Hyundai Veloster engine problems
+        url: "#veloster"
+
+  # Main Content Sections
   section2:
-    title: Hundred of thousands high mileage used Hyundais on the market today are waiting to breakdown.
-    subtitle: >
-      Used Hyundai vehicles are just waiting to breakdown due to Hyundai's poor engineering practices, and years of selling cars with known engine problems. 
-      There have been class action lawsuits that have resulted in a 15yr/150,000 miles extended warranty from Hyundai. But many of the cars covered
-      by this extended warranty have already reached, or are fast appraoching, the warranty expiration. Seeing that a new engine
-      starts at $7,000 from Hyundai, it's important to know if your vehicle is impacted. See the list of impacted vehicles & engines here.
+    title: Millions of used Hyundais and Kias on the market today were built with failure-prone engines.
+    subtitle: >-
+      Hyundai and Kia have recalled more than 2.7 million US vehicles for engine failure and engine fires,
+      and two class action settlements cover about 6 million vehicles:
+
+
+      * **Engine Settlement I** (Theta II 2.0T/2.4 GDI engines): about 3.96 million vehicles. Hyundai must
+        provide a **lifetime** engine warranty, but only if the vehicle has had the Knock Sensor Detection
+        System (KSDS) software update, Campaign 953.
+
+      * **Engine Settlement II** (Theta II 2.4 MPI, Nu 2.0 GDI and Gamma 1.6 GDI engines): about 2.1 million
+        vehicles. The warranty is **15 years / 150,000 miles**, and the oldest of these cars are already past it.
+
+
+      Seeing that a new engine starts at $7,000 from Hyundai, it's important to know if your vehicle is
+      affected. Find your model below.
     features:
-    - title: Hyundai Sonata
-      text: >
-        * 2011-2015 Sonata Hybrid (YF HEV) vehicles with Theta II 2.4L MPI Atkinson engines
+      - title: Hyundai Sonata
+        id: sonata
+        icon: sonata-small
+        text: >-
+          * **2011–2018 and certain 2019 Sonata** (Theta II 2.4L and 2.0L turbo GDI): Engine Settlement I,
+            lifetime warranty. Recalls 15V-568 (2011–12) and 17V-226 (2013–14).
 
-        * 2016-2019 Sonata Hybrid/Plug-In (LF HEV/PHEV) vehicles with Nu 2.0L GDI engines 
-      # Icon (from static/images/illustrations/icons/___.svg)
-      icon: sonata-small
-    - title: Hyundai Tucson
-      text: >
-        * 2010-2013 Tucson (LM) vehicles with Theta II 2.4L MPI engines
+          * **2011–2015 Sonata Hybrid (YF)** (Theta II 2.4L MPI): Engine Settlement II, 15yr/150k.
+            Recall 20V-746 (2011–13).
 
-        * 2014-2015 Tucson (LM) vehicles with Nu 2.0L GDI engines
-      
-        * 2016-2021 Tucson (TL) vehicles with Nu 2.0L GDI engines
-      icon: tucson-small
-    - title: Hyundai Santa Fe
-      text: >
-        * 2010-2012 Santa Fe (CM) vehicles with Theta II 2.4L MPI engines
-      icon: santa-fe-small
-    - title: Hyundai Elantra
-      text: >
-        * 2014 Elantra Coupe (JK) vehicles with Nu 2.0L GDI engines
+          * **2016–2019 Sonata Hybrid and Plug-In (LF)** (Nu 2.0L GDI): Engine Settlement II, 15yr/150k.
+            Recalls 20V-746 (2016) and 21V-727 (2017).
 
-        * 2014-2016 Elantra (MD) vehicles with Nu 2.0L GDI engines
+      - title: Hyundai Santa Fe and Santa Fe Sport
+        id: santa-fe
+        icon: santa-fe-small
+        text: >-
+          * **2013–2018 and certain 2019 Santa Fe Sport** (Theta II 2.4L and 2.0L turbo GDI): Engine
+            Settlement I, lifetime warranty. Recall 17V-226 (2013–14).
 
-        * 2014-2017 Elantra GT (GD) vehicles with Nu 2.0L GDI engines
+          * **Certain 2019 Santa Fe (TM)** (Theta II GDI): lifetime warranty under Hyundai bulletin
+            TSB 22-EM-001H.
 
-        * 2018-2020 Elantra GT (PD) vehicles with Nu 2.0L GDI engines
-      icon: elantra-small
-    - title: Hyundai Veloster
-      text: >
-        *  2012-2017 Veloster (FS) vehicles with Gamma 1.6L GDI engines
-      icon: veloster-small
+          * **2010–2012 Santa Fe (CM)** (Theta II 2.4L MPI): Engine Settlement II, 15yr/150k.
+            Recall 20V-746 (2012).
+
+      - title: Hyundai Tucson
+        id: tucson
+        icon: tucson-small
+        text: >-
+          * **2014–2015, 2018 and certain 2019 Tucson with the 2.4L GDI** (Theta II): Engine Settlement I,
+            lifetime warranty.
+
+          * **2010–2013 Tucson (LM)** (Theta II 2.4L MPI): Engine Settlement II, 15yr/150k.
+
+          * **2014–2021 Tucson with the 2.0L GDI** (Nu; LM 2014–15, TL 2016–21): Engine Settlement II,
+            15yr/150k. Recall 21V-727 (2017).
+
+      - title: Hyundai Elantra
+        id: elantra
+        icon: elantra-small
+        text: >-
+          * **2014 Elantra Coupe (JK)** (Nu 2.0L GDI): Engine Settlement II, 15yr/150k.
+
+          * **2014–2016 Elantra (MD)** (Nu 2.0L GDI): Engine Settlement II, 15yr/150k.
+
+          * **2014–2017 Elantra GT (GD) and 2018–2020 Elantra GT (PD)** (Nu 2.0L GDI): Engine Settlement II,
+            15yr/150k.
+
+          * **2019–2020 Elantra** (Nu 2.0L MPI): Recall 21V-301, for piston oil rings that were not
+            heat-treated properly.
+
+      - title: Hyundai Veloster and Kona
+        id: veloster
+        icon: veloster-small
+        text: >-
+          * **2012–2017 Veloster (FS)** (Gamma 1.6L GDI): Engine Settlement II, 15yr/150k.
+            Recall 20V-746 (2015–16).
+
+          * **2019–2021 Veloster and Kona** (Nu 2.0L MPI): Recall 21V-301, for piston oil rings.
+
+      - title: Kia (same engines)
+        id: kia
+        text: >-
+          Kia is part of Hyundai Motor Group and uses the same engines.
+
+          * **Engine Settlement I, lifetime warranty** (Theta II GDI): 2011–2018 and certain 2019 Optima,
+            2012–2018 and certain 2019 Sorento, and 2011–2018 and certain 2019 Sportage. Recall 17V-224.
+
+          * **Engine Settlement II, 15yr/150k:**
+            * 2011–2013 Sorento and Sportage (Theta II 2.4L MPI)
+            * 2010–2013 Forte and Forte Koup (Theta II 2.4L MPI)
+            * 2014–2018 Forte and 2014–2016 Forte Koup (Nu 2.0L GDI)
+            * 2011–2016 Optima Hybrid (Theta II MPI) and 2017–2020 Optima Hybrid/PHEV (Nu 2.0L GDI)
+            * 2012–2016 Soul (Gamma 1.6L GDI) and 2014–2019 Soul (Nu 2.0L GDI)
+
+          * **Other engine recalls:**
+            * 19V-120 (2012–16 Soul)
+            * 20V-750 (engine fires)
+            * 21V-844 (2017–18 Optima Hybrid)
+            * 23V-877 (2011 Sorento)
+            * 21V-259 and 25V-099 (2020–23 Soul and Seltos, piston rings)
+
+    footnote: >-
+      **How to check your car:** enter your VIN at [NHTSA.gov/recalls](https://www.nhtsa.gov/recalls) for
+      open recalls. Warranty extensions and service campaigns do **not** appear there, so also ask a dealer
+      to check your VIN for KSDS Campaigns 953, 966 or 982 and for warranty codes TXXI (lifetime) or TXXM
+      (15yr/150k). Coverage depends on the exact engine in your car.
+
+      Sources: NHTSA recall database; *In re Hyundai and Kia Engine Litigation*, No. 8:17-cv-00838
+      (C.D. Cal., final approval May 10, 2021); *In re Hyundai and Kia Engine Litigation II*,
+      No. 8:18-cv-02223 (C.D. Cal., final approval April 9, 2024); Hyundai TSBs 22-EM-001H, 22-EM-006H
+      and 22-01-023H. Last updated December 2026.
+
   section3:
     title: Read the Service Campaign Below.
-    subtitle: Get the facts.
+    subtitle: >-
+      Get the facts. Hyundai's own dealer bulletin, TSB 22-01-023H (Service Campaign T6G), covers DTC P1326
+      engine bearing inspection and engine replacement.
     image: illustrations/hyundai-ebi.png
+    imagealt: First page of Hyundai TSB 22-01-023H, Service Campaign T6G, DTC P1326 engine bearing inspection
     buttonText: Read Now
     buttonLink: "https://static.nhtsa.gov/odi/tsbs/2022/MC-10211662-0001.pdf"
+
   section6:
     title: What can you do?
     subtitle: >
       Hyundai has worked tirelessly to avoid admitting guilt in the class action lawsuit, even though
-      they purposefully sold and marketed cars that had a known problem that leads to costly engine failure and possible fire.
-      
+      they purposefully sold and marketed cars that had a known problem that leads to costly engine
+      failure and possible fire.
     features:
-    - title: NEVER Buy a Used or New Hyundai
-      text: >
-        * **Used Hyundais** - It's not a matter of IF, it's a matter of WHEN these engines will fail. There are numerous cases where 
-        Hyundai failed to honor the extended warranty as a way to avoid paying for new engines.
+      - title: NEVER Buy a Used or New Hyundai
+        text: >
+          * **Used Hyundais** - It's not a matter of IF, it's a matter of WHEN these engines will fail.
+            There are numerous cases where Hyundai failed to honor the extended warranty as a way to
+            avoid paying for new engines.
 
-        * **New Hyundais** - While Hyundai offers "Hyundai Assurance" on all new vehicles, do you really want to do business with a company
-        that continued to produce, market, & sell faulty vehicles? Many of these failed engines have caught fire when failing.
-        Is it worth putting you and your family's lives at risk for "the industry's best warranty"?
-    - title: Sell Your Hyundai
-      text: >
-        If you're close to the 15yr/150,000 mile extended warranty expiration, get out of the vehicle as soon as possible.
-        This is espcially important if you have a loan on a used car that could fail and leave you with no car and a loan due.
-        A new engine from Hyundai starts at $7000.
-    - title: Tell Your Family & Frineds
-      text: >
-        If you know someone who owns a Hyundai, share with them this site and the relevant service bulletin so they can
-        plan a way out of their current Hyundai vehicle.
+          * **New Hyundais** - While Hyundai offers "Hyundai Assurance" on all new vehicles, do you
+            really want to do business with a company that continued to produce, market, & sell faulty
+            vehicles? Many of these failed engines have caught fire when failing. Is it worth putting
+            you and your family's lives at risk for "the industry's best warranty"?
+
+      - title: Sell Your Hyundai
+        text: >
+          If you're close to the 15yr/150,000 mile extended warranty expiration, get out of the vehicle
+          as soon as possible. This is especially important if you have a loan on a used car that could
+          fail and leave you with no car and a loan due. A new engine from Hyundai starts at $7000.
+
+      - title: Tell Your Family & Friends
+        text: >
+          If you know someone who owns a Hyundai, share with them this site and the relevant service
+          bulletin so they can plan a way out of their current Hyundai vehicle.
+
+  # Video Section
   videos:
     title: Don't Take Our Word
     subtitle: Here's what others are saying...
-    urls: 
-      - url: https://www.youtube.com/embed/NmTX36vlGLU?si=ycxfMkt8EqJaIP_S 
+    urls:
+      - url: https://www.youtube.com/embed/NmTX36vlGLU?si=ycxfMkt8EqJaIP_S
       - url: https://www.youtube.com/embed/PQtpznZEO4s?si=RdFLw-KpVUZLXJ3t
 
+  # Footer Configuration
   footer:
-  #   # Logo (from static/images/logos/___)
-   logo: Hyundai-logo.svg
-   copyleft: >
-    © 2025 CC BY-SA 4.0. Any use of trademarks, logos, brand names, or other material is 
-    protected under the fair use doctrine, US Code Title 17, Section 107.
-    All trademarks, logos and brand names are the property of their respective owners. 
-    Use of these trademarks, logos, and brand names does not imply endorsement.
-   # Social Media Title
-   #socialmediatitle: Follow Us
-   # Social media links (GitHub, Twitter, etc.). All are optional.
-   #socialmedia:
-   #- link: https://github.com/StefMa
-     # Icons are from Font Awesome
-    # icon: instagram
-  #   - link: https://dribbble.com/#
-  #     icon: dribbble
-  #   - link: https://facebook.com/#
-  #     icon: facebook
-  #   - link: https://twitter.com/StefMa91
-  #     icon: twitter
-  #   - link: https://bitbucket.org/#
-  #     icon: bitbucket
-  #   bulmalogo: true
-  #   quicklinks:
-  #     column1:
-  #       title: "Product"
-  #       links:
-  #       - text: Discover features
-  #         link: /
-  #       - text: Why choose our product?
-  #         link: /
-  #       - text: Compare features
-  #         link: /
-  #       - text: Our roadmap
-  #         link: /
-  #       - text: AGB
-  #         link: /agb
-  #     column2:
-  #       title: "Docs"
-  #       links:
-  #       - text: Get started
-  #         link: /
-  #       - text: User guides
-  #         link: /
-  #       - text: Admin guide
-  #         link: /
-  #       - text: Developers
-  #         link: /
-  #     column3:
-  #       title: "Blog"
-  #       links:
-  #       - text: Latest news
-  #         link: /blog/first
-  #       - text: Tech articles
-  #         link: /blog/second
+    logo: Hyundai-logo.svg
+    copyleft: >
+      © 2025 CC BY-SA 4.0. Any use of trademarks, logos, brand names, or other material is
+      protected under the fair use doctrine, US Code Title 17, Section 107.
+      All trademarks, logos and brand names are the property of their respective owners.
+      Use of these trademarks, logos, and brand names does not imply endorsement.
