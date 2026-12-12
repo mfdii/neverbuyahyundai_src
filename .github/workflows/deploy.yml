@@ -50,3 +50,24 @@ jobs:
           user_name: github-actions[bot]
           user_email: 41898282+github-actions[bot]@users.noreply.github.com
           commit_message: "Deploy ${{ github.sha }}"
+
+      # Tell Bing (and other IndexNow engines) about every page in the sitemap.
+      # The key file lives in static/; a failure here never fails the deploy.
+      - name: Submit sitemap URLs to IndexNow
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        run: |
+          KEYFILE=$(ls static/ | grep -E '^[0-9a-f]{32}\.txt$' | head -1)
+          KEY=${KEYFILE%.txt}
+          HOST=$(grep -oP '(?<=<loc>)https://[^/<]+' public/sitemap.xml | head -1 | sed 's|https://||')
+          python3 - "$KEY" "$HOST" <<'EOF'
+          import json, re, sys, urllib.request
+          key, host = sys.argv[1], sys.argv[2]
+          urls = re.findall(r"<loc>([^<]+)</loc>", open("public/sitemap.xml").read())
+          body = json.dumps({"host": host, "key": key,
+                             "keyLocation": f"https://{host}/{key}.txt", "urlList": urls}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
+                                       headers={"Content-Type": "application/json; charset=utf-8"})
+          with urllib.request.urlopen(req, timeout=30) as r:
+              print(f"IndexNow: submitted {len(urls)} URLs, HTTP {r.status}")
+          EOF
