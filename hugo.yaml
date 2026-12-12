@@ -183,8 +183,11 @@ params:
   # Footer Configuration
   footer:
     logo: Hyundai-logo.svg
+    credits: >-
+      Elantra photo: [Elise240SX](https://commons.wikimedia.org/wiki/File:2016_Hyundai_Elantra_Sport_in_Scarlet_Red_Pearl,_Front_Right,_05-21-2022.jpg),
+      [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons (background removed).
     copyleft: >
-      © 2025 CC BY-SA 4.0. Any use of trademarks, logos, brand names, or other material is
+      CC BY-SA 4.0. Any use of trademarks, logos, brand names, or other material is
       protected under the fair use doctrine, US Code Title 17, Section 107.
       All trademarks, logos and brand names are the property of their respective owners.
       Use of these trademarks, logos, and brand names does not imply endorsement.

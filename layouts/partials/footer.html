@@ -16,7 +16,9 @@
       <div class="column">
         <div class="footer-column">
           <div class="footer-header">
-              <p>{{ $copyleft }}</p>
+              <p>© {{ now.Year }} {{ $copyleft }}</p>
+              {{- with index $footer "credits" }}<p class="footer-credits">{{ . | markdownify }}</p>{{ end }}
+              <style>.footer-credits{margin-top:.75rem;font-size:.85rem;opacity:.85}.footer-credits a{color:#dbe4ff;text-decoration:underline}</style>
           </div>
         </div>
       </div>
