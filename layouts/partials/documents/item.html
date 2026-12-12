@@ -1,0 +1,8 @@
+<article class="doc-item">
+  <h3 class="doc-title"><a href="{{ .url }}" target="_blank" rel="noopener">{{ .title }}</a></h3>
+  {{- if or .date .source }}
+  <p class="doc-meta">{{ with .date }}{{ . }}{{ end }}{{ if and .date .source }} · {{ end }}{{ with .source }}{{ . }}{{ end }}</p>
+  {{- end }}
+  <div class="doc-summary">{{ .summary | markdownify }}</div>
+  {{- with .archive }}{{ partial "documents/archive-link.html" . }}{{ end }}
+</article>

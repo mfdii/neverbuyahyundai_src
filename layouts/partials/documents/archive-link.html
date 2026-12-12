@@ -1,0 +1,4 @@
+{{- $path := cond (hasPrefix . "/") (strings.TrimPrefix "/" .) (printf "documents/%s" .) }}
+{{- $size := "" }}
+{{- with os.Stat (printf "static/%s" $path) }}{{ $size = printf "%.0f KB" (div (float .Size) 1024) }}{{ if gt .Size 1048576 }}{{ $size = printf "%.1f MB" (div (float .Size) 1048576) }}{{ end }}{{ end }}
+<p class="doc-archive"><a href="{{ $path | relURL }}">Archived copy</a> <span>(PDF{{ with $size }}, {{ . }}{{ end }})</span></p>

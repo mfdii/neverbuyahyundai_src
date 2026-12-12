@@ -1,0 +1,88 @@
+{{ define "title" }}{{ .Title }}{{ end }}
+{{ define "main" }}
+{{- $d := .Site.Data.documents }}
+<section class="hero is-default is-bold">
+  {{ partial "navbar.html" . }}
+  {{ partial "navbar-clone.html" . }}
+</section>
+
+<section class="section docs-page">
+  <div class="container">
+    <div class="columns">
+      <div class="column is-10 is-offset-1">
+        <h1 class="title is-2">{{ .Title }}</h1>
+        <div class="content docs-intro">{{ .Content }}</div>
+        <p class="docs-toc">
+          <a href="#check">Check your car</a> · <a href="#bulletins">Dealer bulletins</a> ·
+          <a href="#recalls">Recalls</a> · <a href="#investigations">Investigations &amp; penalties</a> ·
+          <a href="#court">Court documents</a> · <a href="#related">Related safety alerts</a>
+        </p>
+
+        <h2 class="title is-4" id="check">Check your car</h2>
+        {{ range $d.tools }}{{ partial "documents/item.html" . }}{{ end }}
+        <article class="doc-item">
+          <h3 class="doc-title">Ask a Hyundai or Kia dealer</h3>
+          <div class="doc-summary">Ask them to run your VIN and tell you, in writing, whether the knock sensor
+          update (Hyundai Campaign 953, 966 or 982) has been done and whether the car is covered by warranty
+          code TXXI (lifetime) or TXXM (15yr/150k).</div>
+        </article>
+
+        <h2 class="title is-4" id="bulletins">Hyundai dealer bulletins (TSBs)</h2>
+        <p class="docs-note">Technical service bulletins are instructions to dealers. Manufacturers file them with NHTSA, but they are not recalls.</p>
+        {{ range $d.bulletins }}{{ partial "documents/item.html" . }}{{ end }}
+
+        <h2 class="title is-4" id="recalls">NHTSA engine recalls</h2>
+        <p class="docs-note">Units are NHTSA's count of potentially affected US vehicles. Click a recall number for NHTSA's recall page.</p>
+        <div class="table-container">
+          <table class="table is-striped is-fullwidth is-narrow docs-table">
+            <thead><tr><th>Recall</th><th>Brand</th><th>Vehicles</th><th class="has-text-right">Units</th><th>Problem</th></tr></thead>
+            <tbody>
+            {{- range $d.recalls }}
+              <tr>
+                <td><a href="https://www.nhtsa.gov/recalls?nhtsaId={{ .id }}" target="_blank" rel="noopener">{{ printf "%s-%s" (substr .id 0 3) (substr .id 3) }}</a>
+                  {{- with .archive }}<br><a class="doc-archive-inline" href="{{ printf "documents/%s" . | relURL }}">PDF</a>{{ end }}</td>
+                <td>{{ .brand }}</td>
+                <td>{{ .vehicles }}</td>
+                <td class="has-text-right">{{ .units }}</td>
+                <td>{{ .issue }}</td>
+              </tr>
+            {{- end }}
+            </tbody>
+          </table>
+        </div>
+
+        <h2 class="title is-4" id="investigations">NHTSA investigations &amp; penalties</h2>
+        {{ range $d.investigations }}{{ partial "documents/item.html" . }}{{ end }}
+
+        <h2 class="title is-4" id="court">Court documents</h2>
+        {{ range $d.court }}{{ partial "documents/item.html" . }}{{ end }}
+
+        <h2 class="title is-4" id="related">Related safety alerts</h2>
+        {{ range $d.related }}{{ partial "documents/item.html" . }}{{ end }}
+
+        <p class="docs-note mt-20">Last updated {{ .Lastmod.Format "January 2, 2006" }}. Found a broken link or a document we should add? Open an issue on <a href="https://github.com/mfdii/neverbuyahyundai_src/issues">GitHub</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .docs-page { padding-top: 2rem; }
+  .docs-page .column { min-width: 0; }
+  .docs-page .doc-title a, .docs-page .doc-summary { overflow-wrap: anywhere; }
+  @media (max-width: 768px) { .docs-page h1.title { font-size: 1.75rem; } }
+  .docs-intro { margin-top: 1rem; }
+  .docs-toc { margin: 1.5rem 0 2rem; }
+  .docs-page h2.title { margin-top: 3rem; padding-bottom: .5rem; border-bottom: 2px solid #eee; scroll-margin-top: 80px; }
+  .docs-note { color: #777; font-size: .95rem; margin-bottom: 1rem; }
+  .doc-item { margin: 1.5rem 0; }
+  .doc-title { font-size: 1.1rem; font-weight: 600; margin-bottom: .25rem; }
+  .doc-meta { color: #888; font-size: .9rem; margin-bottom: .35rem; }
+  .doc-summary { color: #444; }
+  .doc-archive { font-size: .9rem; margin-top: .35rem; }
+  .doc-archive span, .doc-archive-inline { color: #888; font-size: .85rem; }
+  .docs-table { font-size: .92rem; }
+  .docs-table td:first-child { white-space: nowrap; }
+</style>
+{{ partial "footer.html" . }}
+{{ end }}

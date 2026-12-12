@@ -15,5 +15,8 @@
     <p class="has-text-centered mt-20">
       <a class="button cta is-large rounded secondary-btn raised" href="{{ $section3.buttonlink }}" target="_blank" rel="noopener">{{ $section3.buttontext }}</a>
     </p>
+    {{- with $section3.morelink }}
+    <p class="has-text-centered mt-20"><a href="{{ . }}">{{ $section3.moretext }} &rarr;</a></p>
+    {{- end }}
   </div>
 </section>

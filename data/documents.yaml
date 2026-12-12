@@ -1,0 +1,241 @@
+# Document library shown at /documents/.
+# Each item: title, url (official source), date, source, summary, and optionally
+# archive (a file in static/documents/ kept in case the official link breaks).
+
+tools:
+  - title: NHTSA recall lookup (by VIN)
+    url: https://www.nhtsa.gov/recalls
+    summary: >-
+      Shows open **safety recalls** only. Warranty extensions and service campaigns, including the
+      15yr/150k and lifetime engine warranties and Campaign T6G, do **not** appear here.
+  - title: Hyundai owner site
+    url: https://owners.hyundaiusa.com/
+    summary: Hyundai's owner site, where you can look up recalls for your VIN.
+  - title: Kia owner site
+    url: https://owners.kia.com/
+    summary: Kia's owner portal, where you can look up recalls for your VIN.
+  - title: Hyundai Engine II settlement (official site)
+    url: https://www.hma-e2settlement.com/
+    summary: >-
+      Court-authorized site for *In re Hyundai and Kia Engine Litigation II*, covering the Theta II MPI,
+      Nu 2.0 GDI and Gamma 1.6 GDI Hyundais. Lists class vehicles and claim forms.
+  - title: Kia engine settlement (official site)
+    url: https://www.kiaenginesettlement.com/
+    summary: >-
+      Court-authorized site for the Kia Optima, Sorento and Sportage with Theta II 2.0L/2.4L GDI
+      engines (Engine Settlement I).
+
+bulletins:
+  - title: "TSB 22-EM-001H-1: Engine Warranty Extension (TXXI), limited lifetime"
+    url: https://static.nhtsa.gov/odi/tsbs/2022/MC-10211673-0001.pdf
+    archive: hyundai-tsb-22-EM-001H-1-txxi-lifetime-warranty.pdf
+    date: April 2022
+    source: Hyundai, via NHTSA
+    summary: >-
+      Extends coverage for connecting rod bearing damage to a **limited lifetime warranty** for original
+      and later owners of Theta II GDI vehicles (Engine Settlement I). Requires the knock sensor software
+      update, Service Campaign 953.
+  - title: "TSB 22-EM-006H-2: Engine Warranty Extension (TXXM), 15 years / 150,000 miles"
+    url: https://static.nhtsa.gov/odi/tsbs/2022/MC-10227316-0001.pdf
+    archive: hyundai-tsb-22-EM-006H-2-txxm-15yr-150k-warranty.pdf
+    date: November 2022
+    source: Hyundai, via NHTSA
+    summary: >-
+      Extends coverage for connecting rod bearing damage to **15 years or 150,000 miles** from original
+      retail delivery, for original and later owners (Engine Settlement II vehicles). Dealers, fleets and
+      salvage-title vehicles are excluded. Owners are told the knock sensor update (Campaign 966 or 982)
+      is required; vehicles repaired under Hyundai Recalls 198 and 209 are exempt.
+  - title: "TSB 22-EM-006H: Engine Warranty Extension (TXXM), earlier version"
+    url: https://static.nhtsa.gov/odi/inv/2021/INRD-EA21003-18154.pdf
+    archive: hyundai-tsb-22-EM-006H-txxm-jan-2022.pdf
+    date: January 2022
+    source: Hyundai, filed in NHTSA investigation EA21-003
+    summary: >-
+      The version before 22-EM-006H-2. Added the 2018 Sonata Hybrid/Plug-in, 2018 Tucson (2.0L) and
+      2018–19 Elantra GT (2.0L) to the 15yr/150k extension.
+  - title: "Service Campaign T6G: DTC P1326 engine bearing inspection / engine replacement (TSB 22-01-023H-1)"
+    url: https://static.nhtsa.gov/odi/tsbs/2022/MC-10211662-0001.pdf
+    archive: /images/MC-10211662-0001.pdf
+    date: April 28, 2022
+    source: Hyundai, via NHTSA
+    summary: >-
+      Dealer guide for cars that show a Check Engine light with **code P1326** or engine noise after the
+      knock sensor update (Campaign 966): inspect the connecting rod bearings, then replace the engine or
+      update the engine software.
+  - title: "TXXM / T6G: Engine Warranty Extension and Engine Inspect/Replace, dealer best practice"
+    url: https://static.nhtsa.gov/odi/tsbs/2022/MC-10227320-0001.pdf
+    archive: hyundai-txxm-t6g-dealer-best-practice-nov-2022.pdf
+    date: November 3, 2022
+    source: Hyundai, via NHTSA
+    summary: >-
+      Updated dealer process covering P1326, abnormal engine noise and no-crank/no-start conditions from
+      bearing wear. All T6G replacement engines are now long blocks.
+  - title: "TXXM / T6G dealer notification: TSB 26-01-033H published"
+    url: https://static.nhtsa.gov/odi/tsbs/2026/MC-11030330-0001.pdf
+    archive: hyundai-txxm-t6g-dealer-notification-mar-2026.pdf
+    date: March 26, 2026
+    source: Hyundai, via NHTSA
+    summary: >-
+      Latest update to the T6G program, with the current list of affected vehicles. Adds remanufactured
+      engine codes for 2019–2021 Tucson.
+  - title: "TSB 26-01-033H: Op code / part number reference for Service Campaign T6G"
+    url: https://static.nhtsa.gov/odi/tsbs/2026/MC-11030331-0001.pdf
+    archive: hyundai-tsb-26-01-033H-t6g-op-codes.pdf
+    date: March 2026
+    source: Hyundai, via NHTSA
+    summary: >-
+      Replaces TSB 22-01-024H-2. Lists the parts and claim codes dealers use for T6G engine repairs and
+      replacements.
+
+# NHTSA recalls for engine failure and engine fire. Units are NHTSA's
+# "potentially affected" counts from its recall database.
+recalls:
+  - id: 15V568
+    brand: Hyundai
+    vehicles: 2011–2012 Sonata (2.0T / 2.4 GDI)
+    units: 470,000
+    issue: Engine seizure from connecting rod bearing wear
+  - id: 17V226
+    brand: Hyundai
+    vehicles: 2013–2014 Sonata, 2013–2014 Santa Fe Sport (Theta II GDI)
+    units: 572,000
+    issue: Engine seizure from connecting rod bearing wear
+    archive: nhtsa-recall-17V226-part-573.pdf
+  - id: 17V224
+    brand: Kia
+    vehicles: 2011–2014 Optima, 2012–2014 Sorento, 2011–2013 Sportage (Theta II GDI)
+    units: 618,160
+    issue: Engine seizure from connecting rod bearing wear
+  - id: 18V907
+    brand: Kia
+    vehicles: 2011–2018 Optima, Sorento, Sportage with replacement engines
+    units: 71,653
+    issue: Fire risk from damage during engine replacement
+  - id: 18V934
+    brand: Hyundai
+    vehicles: 2011–2014 Sonata, 2013–2014 Santa Fe Sport with replacement engines
+    units: 150,730
+    issue: High-pressure fuel pipe damaged during engine replacement; fire risk
+    archive: nhtsa-recall-18V934-part-573.pdf
+  - id: 19V120
+    brand: Kia
+    vehicles: 2012–2016 Soul (1.6 GDI)
+    units: 378,967
+    issue: Catalytic converter overheating can damage pistons; fire risk
+  - id: 20V746
+    brand: Hyundai
+    vehicles: 2012 Santa Fe, 2011–2013 and 2016 Sonata Hybrid, 2015–2016 Veloster
+    units: 128,948
+    issue: Connecting rod bearing wear; fire risk (Hyundai Recall 198)
+  - id: 20V750
+    brand: Kia
+    vehicles: 2012–2013 Sorento, 2012–2015 Forte/Forte Koup, 2011–2013 Optima Hybrid, 2014–2015 Soul, 2012 Sportage
+    units: 294,756
+    issue: Engine compartment fire
+    archive: kia-recall-20V750-sc200-qa.pdf
+  - id: 21V727
+    brand: Hyundai
+    vehicles: 2017 Tucson, 2017 Sonata Hybrid
+    units: 95,515
+    issue: Connecting rod bearing wear; fire risk (Hyundai Recall 209)
+  - id: 21V844
+    brand: Kia
+    vehicles: 2017–2018 Optima Hybrid / Plug-in Hybrid
+    units: 10,731
+    issue: Connecting rod bearing wear
+  - id: 21V301
+    brand: Hyundai
+    vehicles: 2019–2020 Elantra, 2019–2021 Kona and Veloster (Nu 2.0 MPI)
+    units: 158,493
+    issue: Piston oil rings not heat-treated properly
+  - id: 21V259
+    brand: Kia
+    vehicles: 2020–2021 Soul, 2021 Seltos (Nu 2.0 MPI)
+    units: 147,249
+    issue: Piston oil rings not heat-treated properly
+  - id: 23V877
+    brand: Kia
+    vehicles: 2011 Sorento (Theta II MPI)
+    units: 79,812
+    issue: Engine failure; fire risk
+  - id: 25V099
+    brand: Kia
+    vehicles: 2021–2023 Seltos and Soul
+    units: 137,256
+    issue: Piston oil rings
+
+investigations:
+  - title: "NHTSA RQ17-004: Recall Query, Theta II recall scope and timeliness (closing resume)"
+    url: https://static.nhtsa.gov/odi/inv/2017/INCLA-RQ17004-5689.PDF
+    archive: nhtsa-rq17-004-closing-resume.pdf
+    date: Opened May 18, 2017; closed December 22, 2021
+    source: NHTSA Office of Defects Investigation
+    summary: >-
+      Investigated whether Hyundai's Theta II recalls 15V-568 and 17V-226 (about 1,042,000 vehicles) were
+      big enough and fast enough.
+  - title: "NHTSA EA21-003: Engineering Analysis, engine fires (opening resume)"
+    url: https://static.nhtsa.gov/odi/inv/2021/INOA-EA21003-5198.PDF
+    archive: nhtsa-ea21-003-opening-resume.pdf
+    date: December 22, 2021
+    source: NHTSA Office of Defects Investigation
+    summary: >-
+      Opened over engine fires in an estimated **3,000,000** Hyundai and Kia vehicles from 2011–2016,
+      citing 78 fire complaints, and reviewed whether earlier recall remedies worked.
+  - title: "NHTSA EA21-003: Engineering Analysis, engine fires (closing resume)"
+    url: https://static.nhtsa.gov/odi/inv/2021/INCLA-EA21003-11085.pdf
+    archive: nhtsa-ea21-003-closing-resume.pdf
+    date: Closed February 5, 2024
+    source: NHTSA Office of Defects Investigation
+    summary: >-
+      Closing summary listing the Hyundai and Kia models reviewed. The investigation led to recall 23V-877
+      and to required re-notification of owners.
+  - title: "NHTSA consent orders with Hyundai and Kia over the Theta II recalls"
+    url: https://www.nhtsa.gov/press-releases/nhtsa-announces-consent-orders-hyundai-and-kia-over-theta-ii-recall
+    date: November 2020
+    source: NHTSA press release
+    summary: >-
+      Civil penalties of up to **$210 million** (Hyundai $140M, Kia $70M) for recalling more than 1.6 million
+      Theta II vehicles too slowly and for inaccurate reporting to NHTSA.
+  - title: "NHTSA's first whistleblower award"
+    url: https://www.nhtsa.gov/press-releases/first-whistleblower-award
+    date: November 2021
+    source: NHTSA press release
+    summary: >-
+      More than **$24 million**, the legal maximum of 30% of the penalties, paid to the former Hyundai engineer
+      whose reports about the Theta II engine led to the consent orders.
+
+court:
+  - title: "Engine Settlement I: Order granting final approval"
+    url: https://www.classaction.org/media/in-re-kia-engine-litigation-final-settlement-approval.pdf
+    archive: engine-settlement-1-final-approval-order.pdf
+    date: May 10, 2021
+    source: "U.S. District Court, C.D. Cal., No. 8:17-cv-00838-JLS-JDE, Doc. 202"
+    summary: >-
+      Final approval of the Theta II GDI settlement covering about **3.96 million** Hyundai and Kia
+      vehicles, including the lifetime engine warranty. Lists the class vehicles.
+  - title: "Engine Settlement II: Settlement agreement"
+    url: https://www.classaction.org/media/in-re-hyundai-and-kia-engine-litigation-ii-settlement-agreement.pdf
+    archive: engine-settlement-2-settlement-agreement.pdf
+    date: Filed September 26, 2022
+    source: "U.S. District Court, C.D. Cal., No. 8:18-cv-02223-JLS-JDE, Doc. 79-2"
+    summary: >-
+      Full terms of the Theta II MPI / Nu / Gamma settlement: the 15yr/150k warranty, reimbursements, the
+      knock sensor update requirement, and the list of Hyundai and Kia class vehicles. Final approval was
+      granted April 9, 2024.
+  - title: "Engine Settlement II: Motion for preliminary approval"
+    url: https://www.classaction.org/media/in-re-hyundai-and-kia-engine-litigation-ii-preliminary-approval-motion.pdf
+    archive: engine-settlement-2-preliminary-approval-motion.pdf
+    date: Filed September 26, 2022
+    source: "U.S. District Court, C.D. Cal., No. 8:18-cv-02223-JLS-JDE, Doc. 79"
+    summary: >-
+      Plaintiffs' summary of the case and the settlement, covering about **2.1 million** class vehicles.
+
+related:
+  - title: "Consumer alert: Kia and Hyundai owners should park outside"
+    url: https://www.nhtsa.gov/press-releases/consumer-alert-kia-and-hyundai-park-outside
+    date: September 2023
+    source: NHTSA press release
+    summary: >-
+      Recalls 23V-651 (Hyundai, 1,649,478 vehicles) and 23V-652 (Kia, 1,730,192 vehicles), about
+      **3.38 million** in total. The anti-lock brake (ABS) module can short and start a fire, even when the
+      car is off. Owners were told to park outside and away from buildings until the vehicle is repaired.

@@ -42,6 +42,11 @@ params:
     sizes: [400, 600]
 
   # Navigation
+  navbar:
+    - title: Affected Vehicles
+      url: /#section2
+    - title: Documents
+      url: /documents/
   navbarlogo:
     image: logos/Hyundai-logo.svg
     link: /
@@ -183,7 +188,8 @@ params:
       **How to check your car:** enter your VIN at [NHTSA.gov/recalls](https://www.nhtsa.gov/recalls) for
       open recalls. Warranty extensions and service campaigns do **not** appear there, so also ask a dealer
       to check your VIN for KSDS Campaigns 953, 966 or 982 and for warranty codes TXXI (lifetime) or TXXM
-      (15yr/150k). Coverage depends on the exact engine in your car.
+      (15yr/150k). Coverage depends on the exact engine in your car. See every source in the
+      [document library](/documents/).
 
       Sources: NHTSA recall database; *In re Hyundai and Kia Engine Litigation*, No. 8:17-cv-00838
       (C.D. Cal., final approval May 10, 2021); *In re Hyundai and Kia Engine Litigation II*,
@@ -199,6 +205,8 @@ params:
     imagealt: First page of Hyundai TSB 22-01-023H, Service Campaign T6G, DTC P1326 engine bearing inspection
     buttonText: Read Now
     buttonLink: "https://static.nhtsa.gov/odi/tsbs/2022/MC-10211662-0001.pdf"
+    morelink: /documents/
+    moretext: Browse all bulletins, recalls and court documents
 
   section6:
     title: What can you do?
