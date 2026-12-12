@@ -8,8 +8,8 @@
         <div class="divider"></div>
       </div>
       <div class="column is-7 mt-60">
-        {{- range $section2.features }}
-        <article class="media icon-box" id="{{ .id | default (urlize .title) }}">
+        {{- range .Site.Data.vehicles.models }}
+        <article class="media icon-box" id="{{ .key }}">
           {{- with .icon }}
           <figure class="media-left">
             <p class="image">
@@ -19,8 +19,14 @@
           {{- end }}
           <div class="media-content mt-50">
             <div class="content">
-              <h3 class="icon-box-title">{{ .title }}</h3>
-              <div class="icon-box-text">{{ .text | markdownify }}</div>
+              <h3 class="icon-box-title"><a href="{{ .page }}">{{ .name }}</a></h3>
+              <ul class="icon-box-text">
+                {{- range .entries }}
+                <li><strong>{{ .years }} {{ .model }}</strong> ({{ .engine }}): {{ partial "vehicles/coverage.html" .coverage }}.
+                  {{- with .recalls }} {{ if gt (len .) 1 }}Recalls{{ else }}Recall{{ end }} {{ partial "vehicles/recalls.html" . }}.{{ end }}</li>
+                {{- end }}
+              </ul>
+              <p><a href="{{ .page }}">{{ $.Site.Params.section2.moretext | default "Details, warning signs and what to do" }} &rarr;</a></p>
             </div>
           </div>
         </article>

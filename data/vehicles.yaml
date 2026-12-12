@@ -1,0 +1,219 @@
+# Affected vehicles. Feeds the homepage list and each model page.
+#
+# coverage:
+#   lifetime      Engine Settlement I (Theta II GDI): limited lifetime engine warranty (TXXI)
+#   lifetime-tsb  Lifetime warranty under Hyundai TSB 22-EM-001H, not named in the settlement order
+#   15yr          Engine Settlement II (Theta II MPI / Nu / Gamma): 15 years / 150,000 miles (TXXM)
+#   recall        Recall only; not part of either engine settlement
+#
+# Sources: Engine I final approval order (5/10/2021) p. 4; Engine II settlement agreement §G and
+# hma-e2settlement.com; Hyundai TSBs 22-EM-001H-1, 22-EM-006H-2, 26-01-033H; NHTSA recall database;
+# Kia SC200 (20V-750) Q&A.
+
+models:
+  - key: sonata
+    brand: Hyundai
+    name: Hyundai Sonata
+    icon: sonata-small
+    page: /hyundai-sonata-engine-failure/
+    entries:
+      - years: 2011–2018 and certain 2019
+        model: Sonata
+        engine: Theta II 2.4L GDI / 2.0L turbo GDI
+        coverage: lifetime
+        recalls:
+          - { id: 15V568, years: 2011–2012 }
+          - { id: 17V226, years: 2013–2014 }
+          - { id: 18V934, years: "2011–2014, replacement engines" }
+      - years: 2011–2015
+        model: Sonata Hybrid (YF)
+        engine: Theta II 2.4L MPI
+        coverage: 15yr
+        recalls:
+          - { id: 20V746, years: 2011–2013 }
+      - years: 2016–2019
+        model: Sonata Hybrid / Plug-in Hybrid (LF)
+        engine: Nu 2.0L GDI
+        coverage: 15yr
+        recalls:
+          - { id: 20V746, years: "2016" }
+          - { id: 21V727, years: "2017" }
+
+  - key: santa-fe
+    brand: Hyundai
+    name: Hyundai Santa Fe and Santa Fe Sport
+    icon: santa-fe-small
+    page: /hyundai-santa-fe-engine-failure/
+    entries:
+      - years: 2013–2018 and certain 2019
+        model: Santa Fe Sport
+        engine: Theta II 2.4L GDI / 2.0L turbo GDI
+        coverage: lifetime
+        recalls:
+          - { id: 17V226, years: 2013–2014 }
+          - { id: 18V934, years: "2013–2014, replacement engines" }
+      - years: Certain 2019
+        model: Santa Fe (TM)
+        engine: Theta II 2.4L GDI / 2.0L turbo GDI
+        coverage: lifetime-tsb
+      - years: 2010–2012
+        model: Santa Fe (CM)
+        engine: Theta II 2.4L MPI
+        coverage: 15yr
+        recalls:
+          - { id: 20V746, years: "2012" }
+
+  - key: tucson
+    brand: Hyundai
+    name: Hyundai Tucson
+    icon: tucson-small
+    page: /hyundai-tucson-engine-failure/
+    entries:
+      - years: 2014–2015, 2018 and certain 2019
+        model: Tucson
+        engine: Theta II 2.4L GDI
+        coverage: lifetime
+      - years: 2010–2013
+        model: Tucson (LM)
+        engine: Theta II 2.4L MPI
+        coverage: 15yr
+      - years: 2014–2021
+        model: Tucson (LM 2014–2015, TL 2016–2021)
+        engine: Nu 2.0L GDI
+        coverage: 15yr
+        recalls:
+          - { id: 21V727, years: "2017" }
+
+  - key: elantra
+    brand: Hyundai
+    name: Hyundai Elantra
+    icon: elantra-small
+    page: /hyundai-elantra-engine-failure/
+    entries:
+      - years: "2014"
+        model: Elantra Coupe (JK)
+        engine: Nu 2.0L GDI
+        coverage: 15yr
+      - years: 2014–2016
+        model: Elantra (MD)
+        engine: Nu 2.0L GDI
+        coverage: 15yr
+      - years: 2014–2017
+        model: Elantra GT (GD)
+        engine: Nu 2.0L GDI
+        coverage: 15yr
+      - years: 2018–2020
+        model: Elantra GT (PD)
+        engine: Nu 2.0L GDI
+        coverage: 15yr
+      - years: 2019–2020
+        model: Elantra
+        engine: Nu 2.0L MPI
+        coverage: recall
+        recalls:
+          - { id: 21V301, years: 2019–2020, note: piston oil rings }
+
+  - key: veloster
+    brand: Hyundai
+    name: Hyundai Veloster and Kona
+    icon: veloster-small
+    page: /hyundai-veloster-engine-failure/
+    entries:
+      - years: 2012–2017
+        model: Veloster (FS)
+        engine: Gamma 1.6L GDI
+        coverage: 15yr
+        recalls:
+          - { id: 20V746, years: 2015–2016 }
+      - years: 2019–2021
+        model: Veloster
+        engine: Nu 2.0L MPI
+        coverage: recall
+        recalls:
+          - { id: 21V301, years: 2019–2021, note: piston oil rings }
+      - years: 2019–2021
+        model: Kona
+        engine: Nu 2.0L MPI
+        coverage: recall
+        recalls:
+          - { id: 21V301, years: 2019–2021, note: piston oil rings }
+
+  - key: kia
+    brand: Kia
+    name: Kia (same engines)
+    page: /kia-engine-failure/
+    entries:
+      - years: 2011–2018 and certain 2019
+        model: Optima
+        engine: Theta II 2.4L GDI / 2.0L turbo GDI
+        coverage: lifetime
+        recalls:
+          - { id: 17V224, years: 2011–2014 }
+      - years: 2012–2018 and certain 2019
+        model: Sorento
+        engine: Theta II 2.4L GDI / 2.0L turbo GDI
+        coverage: lifetime
+        recalls:
+          - { id: 17V224, years: 2012–2014 }
+      - years: 2011–2018 and certain 2019
+        model: Sportage
+        engine: Theta II 2.4L GDI / 2.0L turbo GDI
+        coverage: lifetime
+        recalls:
+          - { id: 17V224, years: 2011–2013 }
+      - years: 2011–2013
+        model: Sorento
+        engine: Theta II 2.4L MPI
+        coverage: 15yr
+        recalls:
+          - { id: 23V877, years: "2011" }
+          - { id: 20V750, years: 2012–2013 }
+      - years: 2011–2013
+        model: Sportage
+        engine: Theta II 2.4L MPI
+        coverage: 15yr
+        recalls:
+          - { id: 20V750, years: "2012" }
+      - years: 2010–2013
+        model: Forte and Forte Koup
+        engine: Theta II 2.4L MPI
+        coverage: 15yr
+        recalls:
+          - { id: 20V750, years: 2012–2013 }
+      - years: 2014–2018
+        model: Forte (Forte Koup 2014–2016)
+        engine: Nu 2.0L GDI
+        coverage: 15yr
+        recalls:
+          - { id: 20V750, years: 2014–2015 }
+      - years: 2011–2016
+        model: Optima Hybrid
+        engine: Theta II 2.4L MPI
+        coverage: 15yr
+        recalls:
+          - { id: 20V750, years: 2011–2013 }
+      - years: 2017–2020
+        model: Optima Hybrid / Plug-in Hybrid
+        engine: Nu 2.0L GDI
+        coverage: 15yr
+        recalls:
+          - { id: 21V844, years: 2017–2018 }
+      - years: 2012–2016
+        model: Soul
+        engine: Gamma 1.6L GDI
+        coverage: 15yr
+        recalls:
+          - { id: 19V120, years: 2012–2016 }
+      - years: 2014–2019
+        model: Soul
+        engine: Nu 2.0L GDI
+        coverage: 15yr
+        recalls:
+          - { id: 20V750, years: 2014–2015 }
+      - years: 2020–2023
+        model: Soul and Seltos
+        engine: Nu 2.0L MPI
+        coverage: recall
+        recalls:
+          - { id: 21V259, years: "2020–2021 Soul, 2021 Seltos", note: piston oil rings }
+          - { id: 25V099, years: 2021–2023, note: piston oil rings }

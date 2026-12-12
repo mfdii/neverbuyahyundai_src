@@ -1,0 +1,7 @@
+{{- /* Context: a coverage key. Outputs a short HTML label. */ -}}
+{{- $labels := dict
+  "lifetime" `<a href="/hyundai-engine-settlement-warranty/#lifetime">Engine Settlement I</a>: <strong>lifetime</strong> engine warranty`
+  "lifetime-tsb" `<strong>Lifetime</strong> engine warranty under Hyundai TSB 22-EM-001H`
+  "15yr" `<a href="/hyundai-engine-settlement-warranty/#15yr">Engine Settlement II</a>: <strong>15yr/150k</strong> engine warranty`
+  "recall" `Recall only (not in either engine settlement)` -}}
+{{- index $labels . | safeHTML -}}

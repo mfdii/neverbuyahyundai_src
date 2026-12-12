@@ -1,0 +1,9 @@
+{{- /* Context: list of {id, years, note}. Outputs linked recall numbers. */ -}}
+{{- $out := slice }}
+{{- range . }}
+  {{- $label := printf `<a href="https://www.nhtsa.gov/recalls?nhtsaId=%s" target="_blank" rel="noopener">%s-%s</a>` .id (substr .id 0 3) (substr .id 3) }}
+  {{- $extra := slice }}{{ with .years }}{{ $extra = $extra | append . }}{{ end }}{{ with .note }}{{ $extra = $extra | append . }}{{ end }}
+  {{- with $extra }}{{ $label = printf "%s (%s)" $label (delimit . ", ") }}{{ end }}
+  {{- $out = $out | append $label }}
+{{- end }}
+{{- delimit $out ", " | safeHTML -}}

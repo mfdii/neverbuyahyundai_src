@@ -1,0 +1,49 @@
+---
+title: "Hyundai Sonata Engine Failure: Years, Recalls & Warranty"
+linktitle: Hyundai Sonata
+summary: >-
+  Which Hyundai Sonata and Sonata Hybrid years (2011–2019) have failure-prone Theta II and Nu engines, the NHTSA recalls, and the lifetime or 15yr/150k warranty.
+layout: article
+url: /hyundai-sonata-engine-failure/
+lastmod: 2026-12-12
+faq:
+  - q: Which Hyundai Sonata years have engine problems?
+    a: >-
+      2011–2018 and certain 2019 Sonatas with the Theta II 2.4L or 2.0L turbo GDI engine are covered by
+      Engine Settlement I. The 2011–2015 Sonata Hybrid (Theta II 2.4L MPI) and 2016–2019 Sonata Hybrid and
+      Plug-in Hybrid (Nu 2.0L GDI) are covered by Engine Settlement II.
+  - q: Does my Sonata have a lifetime engine warranty?
+    a: >-
+      If it is a 2011–2018 or certain 2019 non-hybrid Sonata with the Theta II GDI engine, owned by an individual
+      (not a business that resells vehicles), and the knock sensor software update (Campaign 953) has been
+      done, the engine has a limited lifetime warranty for connecting rod bearing damage. Hybrids get
+      15 years / 150,000 miles instead.
+  - q: Was the Sonata engine recalled?
+    a: >-
+      Yes. Recall 15V-568 (470,000 2011–2012 Sonatas built in Alabama) and recall 17V-226 (572,000 2013–2014
+      Sonatas and Santa Fe Sports) covered engine seizure from bearing wear. Recall 18V-934 covered fuel leaks
+      from cars that had their engines replaced. Some Sonata Hybrids are covered by recalls 20V-746 and 21V-727.
+---
+The Sonata is where Hyundai's engine problems became public. In **September 2015**, Hyundai recalled
+**470,000** 2011–2012 Sonatas built at its Alabama plant (recall 15V-568). NHTSA's summary says metal
+debris from machining the crankshaft "may not have been fully removed," restricting oil flow to the
+connecting rod bearings. In **2017** the recall grew to **572,000** 2013–2014 Sonatas and Santa Fe Sports
+(17V-226), this time blamed on "machining errors during the engine manufacturing process."
+
+NHTSA later found Hyundai had recalled these Theta II engines too slowly. In 2020 Hyundai agreed to a civil
+penalty of up to **$140 million**, part of a [$210 million settlement with Hyundai and Kia](/documents/#investigations).
+
+## Affected Sonata models
+
+{{< vehicles "sonata" >}}
+
+"Certain 2019" means 2019 models built before Hyundai added the knock sensor software at the factory.
+Recall 18V-934 covers 150,730 Sonatas and Santa Fe Sports that **already had their engines replaced** under
+15V-568 or 17V-226. The high-pressure fuel pipe may have been damaged or not tightened properly during the
+engine swap, which can cause a fuel leak and fire.
+
+{{< snippet "check-engine" >}}
+
+{{< snippet "warning-signs" >}}
+
+{{< snippet "what-to-do" >}}

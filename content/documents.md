@@ -1,10 +1,10 @@
 ---
-title: "Hyundai & Kia Engine Failure Documents: TSBs, Recalls & Settlements"
+title: "Hyundai & Kia Engine Documents: TSBs, Recalls, Settlements"
 linktitle: Documents
 summary: >-
-  Primary-source library on Hyundai and Kia engine failures: dealer bulletins (TSBs) for code P1326 and
-  the lifetime and 15yr/150k engine warranties, NHTSA recalls and investigations, and court settlement papers.
+  Primary sources on Hyundai and Kia engine failure: dealer TSBs for P1326 and the engine warranties, NHTSA recalls and investigations, and settlement court papers.
 layout: documents
+schematype: CollectionPage
 url: /documents/
 lastmod: 2026-12-12
 ---

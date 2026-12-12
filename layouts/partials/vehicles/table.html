@@ -1,0 +1,17 @@
+{{- /* Context: a model from data/vehicles.yaml */ -}}
+<div class="table-container">
+  <table class="table is-striped is-fullwidth vehicle-table">
+    <thead><tr><th>Model years</th><th>Model</th><th>Engine</th><th>Warranty</th><th>NHTSA recalls</th></tr></thead>
+    <tbody>
+    {{- range .entries }}
+      <tr>
+        <td>{{ .years }}</td>
+        <td>{{ .model }}</td>
+        <td>{{ .engine }}</td>
+        <td>{{ partial "vehicles/coverage.html" .coverage }}</td>
+        <td>{{ with .recalls }}{{ partial "vehicles/recalls.html" . }}{{ else }}None{{ end }}</td>
+      </tr>
+    {{- end }}
+    </tbody>
+  </table>
+</div>

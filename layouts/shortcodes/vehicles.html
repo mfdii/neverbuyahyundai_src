@@ -1,0 +1,2 @@
+{{- $key := .Get 0 }}
+{{- range where .Site.Data.vehicles.models "key" $key }}{{ partial "vehicles/table.html" . }}{{ end -}}

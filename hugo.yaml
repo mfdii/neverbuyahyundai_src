@@ -1,7 +1,7 @@
 # Site Configuration
 baseURL: https://neverbuyahyundai.com/
 languageCode: en-us
-title: "Never Buy a Hyundai: Hyundai & Kia Engine Failure, Recalls & Code P1326"
+title: "Never Buy a Hyundai: Hyundai & Kia Engine Failure & Code P1326"
 theme: hugo-fresh
 publishDir: public
 
@@ -32,8 +32,8 @@ params:
   openGraph: true
   ogimage: images/NoHyundaiAss-urance.jpg
   description: >-
-    Is your Hyundai or Kia affected? Every model with failure-prone Theta II, Nu and Gamma
-    engines, the NHTSA recalls, the lifetime and 15yr/150k engine warranties, and code P1326.
+    Is your Hyundai or Kia affected? Every model with failure-prone Theta II, Nu and Gamma engines,
+    the recalls, lifetime and 15yr/150k warranties, and code P1326.
 
   # Theme Configuration
   preloader: false
@@ -44,7 +44,25 @@ params:
   # Navigation
   navbar:
     - title: Affected Vehicles
-      url: /#section2
+      sublinks:
+        - title: All affected vehicles
+          url: /#section2
+        - title: Hyundai Sonata
+          url: /hyundai-sonata-engine-failure/
+        - title: Hyundai Santa Fe
+          url: /hyundai-santa-fe-engine-failure/
+        - title: Hyundai Tucson
+          url: /hyundai-tucson-engine-failure/
+        - title: Hyundai Elantra
+          url: /hyundai-elantra-engine-failure/
+        - title: Hyundai Veloster and Kona
+          url: /hyundai-veloster-engine-failure/
+        - title: Kia
+          url: /kia-engine-failure/
+    - title: Code P1326
+      url: /hyundai-p1326-code/
+    - title: Am I Covered?
+      url: /hyundai-engine-settlement-warranty/
     - title: Documents
       url: /documents/
   navbarlogo:
@@ -100,90 +118,7 @@ params:
 
       Seeing that a new engine starts at $7,000 from Hyundai, it's important to know if your vehicle is
       affected. Find your model below.
-    features:
-      - title: Hyundai Sonata
-        id: sonata
-        icon: sonata-small
-        text: >-
-          * **2011–2018 and certain 2019 Sonata** (Theta II 2.4L and 2.0L turbo GDI): Engine Settlement I,
-            lifetime warranty. Recalls 15V-568 (2011–12) and 17V-226 (2013–14).
-
-          * **2011–2015 Sonata Hybrid (YF)** (Theta II 2.4L MPI): Engine Settlement II, 15yr/150k.
-            Recall 20V-746 (2011–13).
-
-          * **2016–2019 Sonata Hybrid and Plug-In (LF)** (Nu 2.0L GDI): Engine Settlement II, 15yr/150k.
-            Recalls 20V-746 (2016) and 21V-727 (2017).
-
-      - title: Hyundai Santa Fe and Santa Fe Sport
-        id: santa-fe
-        icon: santa-fe-small
-        text: >-
-          * **2013–2018 and certain 2019 Santa Fe Sport** (Theta II 2.4L and 2.0L turbo GDI): Engine
-            Settlement I, lifetime warranty. Recall 17V-226 (2013–14).
-
-          * **Certain 2019 Santa Fe (TM)** (Theta II GDI): lifetime warranty under Hyundai bulletin
-            TSB 22-EM-001H.
-
-          * **2010–2012 Santa Fe (CM)** (Theta II 2.4L MPI): Engine Settlement II, 15yr/150k.
-            Recall 20V-746 (2012).
-
-      - title: Hyundai Tucson
-        id: tucson
-        icon: tucson-small
-        text: >-
-          * **2014–2015, 2018 and certain 2019 Tucson with the 2.4L GDI** (Theta II): Engine Settlement I,
-            lifetime warranty.
-
-          * **2010–2013 Tucson (LM)** (Theta II 2.4L MPI): Engine Settlement II, 15yr/150k.
-
-          * **2014–2021 Tucson with the 2.0L GDI** (Nu; LM 2014–15, TL 2016–21): Engine Settlement II,
-            15yr/150k. Recall 21V-727 (2017).
-
-      - title: Hyundai Elantra
-        id: elantra
-        icon: elantra-small
-        text: >-
-          * **2014 Elantra Coupe (JK)** (Nu 2.0L GDI): Engine Settlement II, 15yr/150k.
-
-          * **2014–2016 Elantra (MD)** (Nu 2.0L GDI): Engine Settlement II, 15yr/150k.
-
-          * **2014–2017 Elantra GT (GD) and 2018–2020 Elantra GT (PD)** (Nu 2.0L GDI): Engine Settlement II,
-            15yr/150k.
-
-          * **2019–2020 Elantra** (Nu 2.0L MPI): Recall 21V-301, for piston oil rings that were not
-            heat-treated properly.
-
-      - title: Hyundai Veloster and Kona
-        id: veloster
-        icon: veloster-small
-        text: >-
-          * **2012–2017 Veloster (FS)** (Gamma 1.6L GDI): Engine Settlement II, 15yr/150k.
-            Recall 20V-746 (2015–16).
-
-          * **2019–2021 Veloster and Kona** (Nu 2.0L MPI): Recall 21V-301, for piston oil rings.
-
-      - title: Kia (same engines)
-        id: kia
-        text: >-
-          Kia is part of Hyundai Motor Group and uses the same engines.
-
-          * **Engine Settlement I, lifetime warranty** (Theta II GDI): 2011–2018 and certain 2019 Optima,
-            2012–2018 and certain 2019 Sorento, and 2011–2018 and certain 2019 Sportage. Recall 17V-224.
-
-          * **Engine Settlement II, 15yr/150k:**
-            * 2011–2013 Sorento and Sportage (Theta II 2.4L MPI)
-            * 2010–2013 Forte and Forte Koup (Theta II 2.4L MPI)
-            * 2014–2018 Forte and 2014–2016 Forte Koup (Nu 2.0L GDI)
-            * 2011–2016 Optima Hybrid (Theta II MPI) and 2017–2020 Optima Hybrid/PHEV (Nu 2.0L GDI)
-            * 2012–2016 Soul (Gamma 1.6L GDI) and 2014–2019 Soul (Nu 2.0L GDI)
-
-          * **Other engine recalls:**
-            * 19V-120 (2012–16 Soul)
-            * 20V-750 (engine fires)
-            * 21V-844 (2017–18 Optima Hybrid)
-            * 23V-877 (2011 Sorento)
-            * 21V-259 and 25V-099 (2020–23 Soul and Seltos, piston rings)
-
+    # The vehicle list itself comes from data/vehicles.yaml.
     footnote: >-
       **How to check your car:** enter your VIN at [NHTSA.gov/recalls](https://www.nhtsa.gov/recalls) for
       open recalls. Warranty extensions and service campaigns do **not** appear there, so also ask a dealer

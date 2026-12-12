@@ -1,0 +1,78 @@
+{{ define "title" }}{{ .Title }}{{ end }}
+{{ define "main" }}
+<section class="hero is-default is-bold">
+  {{ partial "navbar.html" . }}
+  {{ partial "navbar-clone.html" . }}
+</section>
+
+<section class="section article-page">
+  <div class="container">
+    <div class="columns">
+      <div class="column is-8 is-offset-2">
+        <nav class="breadcrumb is-small" aria-label="breadcrumbs">
+          <ul><li><a href="/">Home</a></li><li class="is-active"><a href="{{ .RelPermalink }}" aria-current="page">{{ .LinkTitle }}</a></li></ul>
+        </nav>
+        <h1 class="title is-2">{{ .Title }}</h1>
+        <p class="article-updated">Updated {{ .Lastmod.Format "January 2006" }} · Sources: <a href="/documents/">document library</a></p>
+
+        <div class="content article-body">
+          {{ .Content }}
+
+          {{- with .Params.faq }}
+          <h2 id="faq">Frequently asked questions</h2>
+          {{- range . }}
+          <h3>{{ .q }}</h3>
+          {{ .a | $.Page.RenderString (dict "display" "block") }}
+          {{- end }}
+          {{- end }}
+        </div>
+
+        <div class="box related-box">
+          <p class="related-title">Check another vehicle</p>
+          <p>
+            {{- $links := slice }}
+            {{- range .Site.Data.vehicles.models }}
+              {{- if ne .page $.RelPermalink }}{{ $links = $links | append (printf `<a href="%s">%s</a>` .page .name) }}{{ end }}
+            {{- end }}
+            {{ delimit $links " · " | safeHTML }}
+          </p>
+          <p class="related-title">Learn more</p>
+          <p>
+            {{- $more := slice }}
+            {{- range slice (dict "u" "/hyundai-p1326-code/" "t" "What code P1326 means") (dict "u" "/hyundai-engine-settlement-warranty/" "t" "Am I covered? Lifetime vs. 15yr/150k warranty") (dict "u" "/documents/" "t" "Document library") }}
+              {{- if ne .u $.RelPermalink }}{{ $more = $more | append (printf `<a href="%s">%s</a>` .u .t) }}{{ end }}
+            {{- end }}
+            {{ delimit $more " · " | safeHTML }}
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{{- with .Params.faq }}
+<script type="application/ld+json">
+{{- $items := slice }}
+{{- range . }}{{ $items = $items | append (dict "@type" "Question" "name" .q "acceptedAnswer" (dict "@type" "Answer" "text" (.a | markdownify | plainify))) }}{{ end }}
+{{ dict "@context" "https://schema.org" "@type" "FAQPage" "mainEntity" $items | jsonify | safeJS }}
+</script>
+{{- end }}
+<script type="application/ld+json">
+{{ dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" (slice (dict "@type" "ListItem" "position" 1 "name" "Home" "item" .Site.BaseURL) (dict "@type" "ListItem" "position" 2 "name" .LinkTitle "item" .Permalink)) | jsonify | safeJS }}
+</script>
+
+<style>
+  .article-page { padding-top: 2rem; }
+  .article-page .column { min-width: 0; }
+  .article-updated { color: #888; font-size: .9rem; margin: -.75rem 0 2rem; }
+  .article-body h2 { margin-top: 2.5rem; padding-bottom: .4rem; border-bottom: 2px solid #eee; }
+  .article-body h3 { font-size: 1.15rem; margin-top: 1.75rem; }
+  .vehicle-table { font-size: .92rem; }
+  .vehicle-table td:first-child { white-space: nowrap; }
+  .related-box { margin-top: 3rem; }
+  .related-title { font-weight: 600; margin-bottom: .25rem; }
+  .related-box p + .related-title { margin-top: 1rem; }
+  @media (max-width: 768px) { .article-page h1.title { font-size: 1.75rem; } .vehicle-table td:first-child { white-space: normal; } }
+</style>
+{{ partial "footer.html" . }}
+{{ end }}

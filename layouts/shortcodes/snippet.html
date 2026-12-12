@@ -1,0 +1,1 @@
+{{- with resources.Get (printf "snippets/%s.md" (.Get 0)) }}{{ $.Page.RenderString (dict "display" "block") .Content }}{{ end -}}
