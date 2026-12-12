@@ -184,8 +184,13 @@ params:
   footer:
     logo: Hyundai-logo.svg
     credits: >-
-      Elantra photo: [Elise240SX](https://commons.wikimedia.org/wiki/File:2016_Hyundai_Elantra_Sport_in_Scarlet_Red_Pearl,_Front_Right,_05-21-2022.jpg),
-      [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons (background removed).
+      Vehicle photos via Wikimedia Commons, backgrounds removed:
+      Elantra by [Elise240SX](https://commons.wikimedia.org/wiki/File:2016_Hyundai_Elantra_Sport_in_Scarlet_Red_Pearl,_Front_Right,_05-21-2022.jpg) (CC BY-SA 4.0);
+      Santa Fe Sport by [HJUdall](https://commons.wikimedia.org/wiki/File:17_Hyundai_Santa_Fe_Sport_2.4L.jpg) (CC0);
+      Sonata by [MercurySable99](https://commons.wikimedia.org/wiki/File:2012_Hyundai_Sonata_Limited,_front_left,_05-09-2023.jpg) (CC BY-SA 4.0);
+      Tucson by [Elise240SX](https://commons.wikimedia.org/wiki/File:2016_Hyundai_Tucson_2.0L_Premium_AWD_in_Caribbean_Blue,_front_left,_2024-08-16.jpg) (CC BY-SA 4.0);
+      Veloster by [Calreyn88](https://commons.wikimedia.org/wiki/File:2012_Hyundai_Veloster_Sport_GDi.jpg) (CC BY 4.0).
+      Licenses: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
     copyleft: >
       CC BY-SA 4.0. Any use of trademarks, logos, brand names, or other material is
       protected under the fair use doctrine, US Code Title 17, Section 107.
