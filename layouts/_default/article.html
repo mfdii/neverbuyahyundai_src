@@ -39,7 +39,7 @@
           <p class="related-title">Learn more</p>
           <p>
             {{- $more := slice }}
-            {{- range slice (dict "u" "/hyundai-p1326-code/" "t" "What code P1326 means") (dict "u" "/hyundai-engine-settlement-warranty/" "t" "Am I covered? Lifetime vs. 15yr/150k warranty") (dict "u" "/documents/" "t" "Document library") }}
+            {{- range slice (dict "u" "/hyundai-years-to-avoid/" "t" "Hyundai & Kia years to avoid") (dict "u" "/hyundai-p1326-code/" "t" "What code P1326 means") (dict "u" "/hyundai-engine-settlement-warranty/" "t" "Am I covered? Lifetime vs. 15yr/150k warranty") (dict "u" "/documents/" "t" "Document library") }}
               {{- if ne .u $.RelPermalink }}{{ $more = $more | append (printf `<a href="%s">%s</a>` .u .t) }}{{ end }}
             {{- end }}
             {{ delimit $more " · " | safeHTML }}
@@ -49,6 +49,8 @@
     </div>
   </div>
 </section>
+
+{{ partial "share.html" . }}
 
 {{- with .Params.faq }}
 <script type="application/ld+json">
@@ -69,6 +71,10 @@
   .article-body h3 { font-size: 1.15rem; margin-top: 1.75rem; }
   .vehicle-table { font-size: .92rem; }
   .vehicle-table td:first-child { white-space: nowrap; }
+  .avoid-table { font-size: .85rem; }
+  .avoid-table td:first-child { white-space: normal; min-width: 8rem; }
+  .avoid-table td:nth-child(3) { min-width: 7rem; }
+  .avoid-table td:nth-child(4) { min-width: 8rem; }
   .related-box { margin-top: 3rem; }
   .related-title { font-weight: 600; margin-bottom: .25rem; }
   .related-box p + .related-title { margin-top: 1rem; }

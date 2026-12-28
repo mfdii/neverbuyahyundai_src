@@ -1,11 +1,11 @@
 ---
-title: "Hyundai Sonata Engine Failure: Years, Recalls & Warranty"
+title: "Hyundai Sonata Years to Avoid: Engine Failure & Recalls"
 linktitle: Hyundai Sonata
 summary: >-
-  Which Hyundai Sonata and Sonata Hybrid years (2011–2019) have failure-prone Theta II and Nu engines, the NHTSA recalls, and the lifetime or 15yr/150k warranty.
+  Which Sonata years to avoid: 2011–2019 Sonatas with Theta II and Nu engines, the engine recalls, the knock sensor update, and lifetime or 15yr/150k warranty.
 layout: article
 url: /hyundai-sonata-engine-failure/
-lastmod: 2026-12-12
+lastmod: 2026-12-28
 faq:
   - q: Which Hyundai Sonata years have engine problems?
     a: >-
@@ -23,6 +23,24 @@ faq:
       Yes. Recall 15V-568 (470,000 2011–2012 Sonatas built in Alabama) and recall 17V-226 (572,000 2013–2014
       Sonatas and Santa Fe Sports) covered engine seizure from bearing wear. Recall 18V-934 covered fuel leaks
       from cars that had their engines replaced. Some Sonata Hybrids are covered by recalls 20V-746 and 21V-727.
+  - q: What year Sonata should I stay away from?
+    a: >-
+      For engine failure, avoid or carefully check any **2011–2019 Sonata**. The 2011–2014 models are the
+      worst: their engines were recalled for bearing wear that can make them seize (recalls 15V-568 and
+      17V-226). 2015–2018 and certain 2019 models have the same Theta II engine family and the same lifetime
+      warranty. Sonata Hybrids from 2011–2019 are in Engine Settlement II.
+  - q: What is the Hyundai Sonata knock sensor recall?
+    a: >-
+      It is usually Hyundai's **Knock Sensor Detection System (KSDS)** software update, Campaign 953. It is a
+      service campaign, not an NHTSA recall, so it will not show up in a recall search. The software listens
+      for the vibration that comes before bearing failure and puts the car in limp mode with code P1326.
+      The lifetime engine warranty only applies if this update has been done.
+  - q: Is my 2011, 2012 or 2013 Sonata engine still under warranty?
+    a: >-
+      Yes, if it has the 2.4L or 2.0L turbo engine and the knock sensor update was done. Engine Settlement I
+      gives these Sonatas a limited **lifetime** warranty for connecting rod bearing damage, with no mileage
+      limit, and it passes to later owners. 2011–2012 models were also recalled under 15V-568 and 2013–2014
+      models under 17V-226. Ask a dealer to check the VIN for warranty code TXXI.
 ---
 The Sonata is where Hyundai's engine problems became public. In **September 2015**, Hyundai recalled
 **470,000** 2011–2012 Sonatas built at its Alabama plant (recall 15V-568). NHTSA's summary says metal

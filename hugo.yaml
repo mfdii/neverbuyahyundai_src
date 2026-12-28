@@ -47,6 +47,8 @@ params:
       sublinks:
         - title: All affected vehicles
           url: /#section2
+        - title: Years to avoid
+          url: /hyundai-years-to-avoid/
         - title: Hyundai Sonata
           url: /hyundai-sonata-engine-failure/
         - title: Hyundai Santa Fe
@@ -123,7 +125,8 @@ params:
       **How to check your car:** enter your VIN at [NHTSA.gov/recalls](https://www.nhtsa.gov/recalls) for
       open recalls. Warranty extensions and service campaigns do **not** appear there, so also ask a dealer
       to check your VIN for KSDS Campaigns 953, 966 or 982 and for warranty codes TXXI (lifetime) or TXXM
-      (15yr/150k). Coverage depends on the exact engine in your car. See every source in the
+      (15yr/150k). Coverage depends on the exact engine in your car. Shopping for a used car? See the
+      [Hyundai and Kia years to avoid](/hyundai-years-to-avoid/). See every source in the
       [document library](/documents/).
 
       Sources: NHTSA recall database; *In re Hyundai and Kia Engine Litigation*, No. 8:17-cv-00838

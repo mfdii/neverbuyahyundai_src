@@ -5,7 +5,7 @@ summary: >-
   Which Santa Fe (2010–2012) and Santa Fe Sport (2013–2019) years have failure-prone Theta II engines, the NHTSA recalls, and which engine warranty applies.
 layout: article
 url: /hyundai-santa-fe-engine-failure/
-lastmod: 2026-12-12
+lastmod: 2026-12-28
 faq:
   - q: Which Santa Fe years have engine problems?
     a: >-
@@ -23,6 +23,17 @@ faq:
       The Engine Settlement II warranty runs 15 years from the original retail sale, so most 2010–2012 Santa Fes
       first sold in 2009–2011 have aged out or will during 2026 and 2027. Check the original sale date with a
       dealer.
+  - q: What is the recall on the 2018 Santa Fe Sport engine?
+    a: >-
+      The 2018 Santa Fe Sport was not part of an NHTSA engine recall; the recall (17V-226) covered 2013–2014
+      models. But the 2018 Santa Fe Sport is in Engine Settlement I, so it has a limited **lifetime** engine
+      warranty for connecting rod bearing damage if the knock sensor update (Campaign 953) was done. If it
+      shows code P1326, Hyundai's Campaign T6G covers the inspection.
+  - q: Does the 2013 Santa Fe have the engine failure problem?
+    a: >-
+      The **2013 Santa Fe Sport** does. It was recalled under 17V-226 and has a lifetime engine warranty under
+      Engine Settlement I. The larger three-row model sold as the Santa Fe in 2013–2018 used a V6 and is not in
+      either engine settlement.
 ---
 Two generations of Santa Fe are affected, with two different Theta II engines and two different warranties.
 The **2013–2019 Santa Fe Sport** shares its Theta II GDI engines with the Sonata and was part of the

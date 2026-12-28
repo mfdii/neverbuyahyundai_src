@@ -5,7 +5,7 @@ summary: >-
   Which Hyundai Tucson years (2010–2021) have failure-prone Theta II and Nu engines, code P1326, the 2017 recall, and the lifetime or 15yr/150k warranty.
 layout: article
 url: /hyundai-tucson-engine-failure/
-lastmod: 2026-12-12
+lastmod: 2026-12-28
 faq:
   - q: Which Hyundai Tucson years have engine problems?
     a: >-
@@ -23,6 +23,17 @@ faq:
       The 2017 Tucson is part of recall 21V-727 (95,515 2017 Tucsons and Sonata Hybrids) for connecting rod
       bearing wear that can cause an engine stall or fire. Other Tucson years are covered by warranty
       extensions and service campaigns, which do not appear in an NHTSA recall search.
+  - q: What year Tucson should I avoid?
+    a: >-
+      For engine failure, check any **2010–2021 Tucson** carefully before buying. The 2014–2015, 2018 and
+      certain 2019 models with the 2.4L engine have a lifetime engine warranty; the rest have 15 years /
+      150,000 miles from the original sale, so 2010–2011 Tucsons are already aging out. The 2017 Tucson was
+      also recalled (21V-727).
+  - q: Is there a Hyundai Tucson engine recall?
+    a: >-
+      Only the 2017 Tucson (recall 21V-727). Every other affected year is covered by warranty extensions and
+      service campaigns instead, which is why a recall search on NHTSA.gov usually comes back clean. Ask a
+      Hyundai dealer to run the VIN for the knock sensor campaigns (953, 966 or 982) and warranty codes TXXI or TXXM.
 ---
 The Tucson has the longest run of affected years of any Hyundai: **2010 through 2021**, across three engines.
 Most Tucsons are covered by **service campaigns and warranty extensions rather than recalls**, so a recall

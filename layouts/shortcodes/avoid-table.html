@@ -1,0 +1,20 @@
+{{- /* Every affected Hyundai and Kia, one row per model/engine, from data/vehicles.yaml */ -}}
+<div class="table-container">
+  <table class="table is-striped is-fullwidth vehicle-table avoid-table">
+    <thead><tr><th>Vehicle</th><th>Years</th><th>Engine</th><th>Warranty</th><th>NHTSA recalls</th></tr></thead>
+    <tbody>
+    {{- range .Site.Data.vehicles.models }}
+      {{- $m := . }}
+      {{- range .entries }}
+      <tr>
+        <td><a href="{{ $m.page }}">{{ $m.brand }} {{ .model }}</a></td>
+        <td>{{ .years }}</td>
+        <td>{{ .engine }}</td>
+        <td>{{ partial "vehicles/coverage.html" .coverage }}</td>
+        <td>{{ with .recalls }}{{ partial "vehicles/recalls.html" . }}{{ else }}None{{ end }}</td>
+      </tr>
+      {{- end }}
+    {{- end }}
+    </tbody>
+  </table>
+</div>
