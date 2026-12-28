@@ -1,26 +1,32 @@
-{{- /* Share call to action. Shares the current page; plain links, no third-party scripts. */ -}}
-{{- $url := .Permalink }}
+{{- /* Share call to action. Context: (dict "page" . "compact" bool). The full band carries the CSS and JS for both; every page that uses compact also has a band. Shares the current page; plain links, no third-party scripts. */ -}}
+{{- $p := .page }}
+{{- $url := $p.Permalink }}
 {{- $text := "Feel duped by Hyundai and Kia? Millions of their engines can fail, and most fixes never show up in a recall search. Check before you or someone you love buys one:" }}
-<section class="share-cta" id="share">
+{{- $buttons := partial "share-buttons.html" (dict "url" $url "text" $text) }}
+{{- if .compact }}
+<div class="share-inline js-share" data-url="{{ $url }}" data-text="{{ $text }}">
+  <span class="share-inline-label">Feel duped? Share this page:</span>
+  {{ $buttons }}
+</div>
+{{- else }}
+<section class="share-cta js-share" id="share" data-url="{{ $url }}" data-text="{{ $text }}">
   <div class="container has-text-centered">
     <h2 class="share-title">Feel duped by Hyundai and Kia?</h2>
-    <p class="share-sub">Our family's used Hyundai lasted nine months before its engine died. Don't let it happen to someone you love. Share <strong>Never Buy a Hyundai</strong> with friends and family before they buy.</p>
-    <div class="share-buttons">
-      <button type="button" class="share-btn share-native" data-method="native" hidden>Share</button>
-      <a class="share-btn" data-method="facebook" href="https://www.facebook.com/sharer/sharer.php?u={{ $url }}" target="_blank" rel="noopener">Facebook</a>
-      <a class="share-btn" data-method="x" href="https://twitter.com/intent/tweet?text={{ $text }}&amp;url={{ $url }}" target="_blank" rel="noopener">X</a>
-      <a class="share-btn" data-method="reddit" href="https://www.reddit.com/submit?url={{ $url }}&amp;title={{ "Feel duped by Hyundai and Kia? Check which years and engines to avoid" }}" target="_blank" rel="noopener">Reddit</a>
-      <a class="share-btn" data-method="sms" href="sms:?&amp;body={{ printf "%s %s" $text $url }}">Text</a>
-      <a class="share-btn" data-method="email" href="mailto:?subject={{ "Before you buy a Hyundai or Kia, read this" }}&amp;body={{ printf "%s\n\n%s" $text $url }}">Email</a>
-      <button type="button" class="share-btn share-copy" data-method="copy">Copy link</button>
-    </div>
+    <p class="share-sub">Our family's used Hyundai lasted nine months before its engine died. Don't let it happen to someone you love. Share with family and friends to <strong>Never Buy a Hyundai</strong>.</p>
+    {{ $buttons }}
   </div>
 </section>
 <style>
   .share-cta { background: #1f2a44; color: #fff; padding: 3rem 1.5rem; }
   .share-title { font-size: 2rem; font-weight: 700; color: #fff; line-height: 1.2; margin-bottom: .75rem; }
   .share-sub { max-width: 40rem; margin: 0 auto 1.5rem; font-size: 1.1rem; color: #dbe4ff; }
-  .share-sub strong { color: #fff; }
+  .share-sub strong { color: #fff; white-space: nowrap; }
+  .share-inline { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: -1rem 0 2rem; padding: .75rem 1rem; background: #f4f6fb; border-radius: 8px; }
+  .share-inline-label { font-weight: 600; color: #1f2a44; margin-right: .25rem; }
+  .share-inline .share-buttons { justify-content: flex-start; gap: .4rem; }
+  .share-inline .share-btn { padding: .3rem .85rem; font-size: .85rem; border-color: #1f2a44; color: #1f2a44; }
+  .share-inline .share-btn:hover, .share-inline .share-btn:focus { background: #1f2a44; color: #fff; }
+  .share-inline .share-native { background: #f39200; border-color: #f39200; color: #fff; }
   .share-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; }
   .share-btn { display: inline-block; padding: .6rem 1.3rem; border-radius: 999px; border: 2px solid #fff; background: transparent; color: #fff; font: inherit; font-weight: 600; cursor: pointer; text-decoration: none; }
   .share-btn:hover, .share-btn:focus { background: #fff; color: #1f2a44; }
@@ -29,16 +35,18 @@
 </style>
 <script>
 (function () {
-  var box = document.getElementById('share'); if (!box) return;
-  var url = {{ $url }}, text = {{ $text }};
   function track(m) { if (window.gtag) gtag('event', 'share', { method: m, content_type: 'page', item_id: location.pathname }); }
-  var nat = box.querySelector('.share-native');
-  if (navigator.share) { nat.hidden = false; nat.addEventListener('click', function () { navigator.share({ title: document.title, text: text, url: url }).then(function () { track('native'); }).catch(function () {}); }); }
-  box.querySelectorAll('a.share-btn').forEach(function (a) { a.addEventListener('click', function () { track(a.dataset.method); }); });
-  var cp = box.querySelector('.share-copy');
-  cp.addEventListener('click', function () {
-    if (!navigator.clipboard) { window.prompt('Copy this link:', url); return; }
-    navigator.clipboard.writeText(url).then(function () { cp.textContent = 'Link copied!'; track('copy'); setTimeout(function () { cp.textContent = 'Copy link'; }, 2500); });
+  document.querySelectorAll('.js-share').forEach(function (box) {
+    var url = box.dataset.url, text = box.dataset.text;
+    var nat = box.querySelector('.share-native');
+    if (navigator.share) { nat.hidden = false; nat.addEventListener('click', function () { navigator.share({ title: document.title, text: text, url: url }).then(function () { track('native'); }).catch(function () {}); }); }
+    box.querySelectorAll('a.share-btn').forEach(function (a) { a.addEventListener('click', function () { track(a.dataset.method); }); });
+    var cp = box.querySelector('.share-copy');
+    cp.addEventListener('click', function () {
+      if (!navigator.clipboard) { window.prompt('Copy this link:', url); return; }
+      navigator.clipboard.writeText(url).then(function () { cp.textContent = 'Link copied!'; track('copy'); setTimeout(function () { cp.textContent = 'Copy link'; }, 2500); });
+    });
   });
 })();
 </script>
+{{- end }}

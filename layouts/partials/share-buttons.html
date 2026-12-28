@@ -1,0 +1,11 @@
+{{- /* Context: (dict "url" "text") */ -}}
+{{- $url := .url }}{{ $text := .text -}}
+<div class="share-buttons">
+  <button type="button" class="share-btn share-native" data-method="native" hidden>Share</button>
+  <a class="share-btn" data-method="facebook" href="https://www.facebook.com/sharer/sharer.php?u={{ $url }}" target="_blank" rel="noopener">Facebook</a>
+  <a class="share-btn" data-method="x" href="https://twitter.com/intent/tweet?text={{ $text }}&amp;url={{ $url }}" target="_blank" rel="noopener">X</a>
+  <a class="share-btn" data-method="reddit" href="https://www.reddit.com/submit?url={{ $url }}&amp;title={{ "Feel duped by Hyundai and Kia? Check which years and engines to avoid" }}" target="_blank" rel="noopener">Reddit</a>
+  <a class="share-btn" data-method="sms" href="sms:?&amp;body={{ printf "%s %s" $text $url }}">Text</a>
+  <a class="share-btn" data-method="email" href="mailto:?subject={{ "Before you buy a Hyundai or Kia, read this" }}&amp;body={{ printf "%s\n\n%s" $text $url }}">Email</a>
+  <button type="button" class="share-btn share-copy" data-method="copy">Copy link</button>
+</div>

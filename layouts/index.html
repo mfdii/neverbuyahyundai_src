@@ -12,6 +12,8 @@
     {{ partial "section2.html" . }}
     {{ end }}
 
+    {{ partial "share.html" (dict "page" . "compact" false) }}
+
     {{ if .Site.Params.section3 }}
     {{ partial "section3.html" . }}
     {{ end }}
@@ -31,8 +33,6 @@
     {{ if .Site.Params.videos }}
     {{ partial "videos.html" . }}
     {{ end }}
-
-    {{ partial "share.html" . }}
 
     {{ if .Site.Params.footer }}
     {{ partial "footer.html" . }}
