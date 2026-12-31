@@ -5,7 +5,7 @@ summary: >-
   Which Sonata years to avoid: 2011–2019 Sonatas with Theta II and Nu engines, the engine recalls, the knock sensor update, and lifetime or 15yr/150k warranty.
 layout: article
 url: /hyundai-sonata-engine-failure/
-lastmod: 2026-12-28
+lastmod: 2026-12-30
 faq:
   - q: Which Hyundai Sonata years have engine problems?
     a: >-
@@ -41,6 +41,13 @@ faq:
       gives these Sonatas a limited **lifetime** warranty for connecting rod bearing damage, with no mileage
       limit, and it passes to later owners. 2011–2012 models were also recalled under 15V-568 and 2013–2014
       models under 17V-226. Ask a dealer to check the VIN for warranty code TXXI.
+  - q: Is my 2015, 2016, 2017, 2018 or 2019 Sonata engine covered?
+    a: >-
+      A 2015–2018 or certain 2019 Sonata with the 2.4L or 2.0L turbo engine was not recalled (the engine recalls
+      covered 2011–2014), but it is in Engine Settlement I, so it has the same limited **lifetime** engine
+      warranty for connecting rod bearing damage, as long as the knock sensor update (Campaign 953) was done.
+      A 2015 Sonata Hybrid and a 2016–2019 Sonata Hybrid or Plug-in Hybrid get 15 years / 150,000 miles under
+      Engine Settlement II instead; 2016 and 2017 hybrids were also recalled (20V-746 and 21V-727).
 ---
 The Sonata is where Hyundai's engine problems became public. In **September 2015**, Hyundai recalled
 **470,000** 2011–2012 Sonatas built at its Alabama plant (recall 15V-568). NHTSA's summary says metal
